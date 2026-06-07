@@ -1,0 +1,109 @@
+<resources>
+    <string name="Rhythm">RhythmDrop</string>
+    <string name="app_name">Rhythem Drop</string>
+
+    <string name="Username">Username</string>
+    <string name="log_password">Password</string>
+    <string name="RememberMe">Remember Me</string>
+    <string name="Login">Login</string>
+    <string name="Register">Register</string>
+    <string name="Logo">Logo</string>
+    <string name="Uname">Enter Username</string>
+    <string name="Pass">Enter Password</string>
+    <string name="FirstName">Enter First Name</string>
+    <string name="LastName">Enter Last Name</string>
+    <string name="Email">Enter Email</string>
+    <string name="ConfirmEmailAddress">Confirm Email Address</string>
+
+    <string name="SignUp">Sign Up</string>
+    <string name="registrationPage">Registration Page</string>
+    <string name="Create_an_Account"> Create an Account</string>
+
+    <string name="welcome_message">"Move to the Beat, Feel the Rhythm!" 🎶✨
+
+RhythmDrop transforms your every step into music, Walk, dance, or run—let your movements create the soundtrack of your life! 🚀</string>
+    <string name="device_name_hint">Device Name</string>
+    <string name="devicereg">Device Registration</string>
+    <string name="device_id_hint">Device ID</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_off">ON/OFF</string>
+    <string name="connect">Connect</string>
+    <string name="title_activity_bottom">bottom</string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="title_home">Save Beats</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="faq">FAQ</string>
+    <string name="title_Settings">Settings</string>
+    <string name="title_profiLe">Profile</string>
+    <string name="Logout">Logout</string>
+    <string name="Exit">Exit</string>
+    <string name="FAQ">FAQ</string>
+
+    <!-- Button Labels -->
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_generate_graph">Generate Graph</string>
+
+    <!-- UI Labels -->
+    <string name="music_status">Music is Capturing...</string>
+    <string name="sensor_name">Sensor Name</string>
+    <string name="sensor_value">Sensor Value</string>
+    <string name="icon">Icon</string>
+    <string name="select">Select</string>
+
+    <!-- Sensor Data -->
+    <string name="sensor_1">Sensor 1</string>
+    <string name="sensor_value_1">45.6</string>
+
+
+    <!-- Toolbar Title -->
+    <string name="settings_title">Settings</string>
+
+    <!-- Baud Rate Options -->
+    <string-array name="baud_rate_options">
+        <item>1200</item>
+        <item>2400</item>
+        <item>4800</item>
+        <item>9600</item>
+        <item>14400</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>57600</item>
+        <item>115200</item>
+    </string-array>
+
+    <!-- Data Bits Options -->
+    <string-array name="data_bits_options">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <!-- Parity Options -->
+    <string-array name="parity_options">
+        <item>None</item>
+        <item>Even</item>
+        <item>Odd</item>
+        <item>Mark</item>
+        <item>Space</item>
+    </string-array>
+
+    <!-- Stop Bits Options -->
+    <string-array name="stop_bits_options">
+        <item>1</item>
+        <item>1.5</item>
+        <item>2</item>
+    </string-array>
+    <string name="title_activity_bottom1">bottom1</string>
+    <string name="title_activity_bottom_nevigation">BottomNevigation</string>
+    <string name="title_activity_bottomnav">bottomnav</string>
+    <string name="title_notifications">Notifications</string>
+
+
+</resources>

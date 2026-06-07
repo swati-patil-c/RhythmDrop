@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:id="@+id/SplIcon"
+        android:layout_width="match_parent"
+        android:layout_height="292dp"
+        android:layout_marginEnd="8dp"
+        android:layout_x="-19dp"
+        android:layout_y="115dp"
+        android:src="@drawable/spl" />
+
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="76dp"
+        android:layout_y="418dp"
+        android:fontFamily="@font/architects_daughter"
+        android:gravity="center"
+        android:text="Rhythm Drop"
+        android:textAllCaps="true"
+        android:textColor="@color/blk"
+        android:textSize="35dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/app_tagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="13dp"
+        android:layout_y="471dp"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:text="Get Movin', Get Groovin' with Rythemdrop"
+        android:textAllCaps="true"
+        android:textColor="@color/blk"
+        android:textSize="15dp"
+        android:textStyle="bold" />
+
+</AbsoluteLayout>
